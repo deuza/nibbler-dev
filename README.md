@@ -8,9 +8,9 @@
 ![GitHub commit activity](https://img.shields.io/github/commit-activity/t/deuza/nibbler?style=plastic)
 ![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/deuza/nibbler?style=plastic)
 
-> **This repository is no longer maintained.** The project lives on at [deuza/nibbler](https://github.com/deuza/nibbler). This repository remains online only for the pull requests opened on [rooklift/nibbler](https://github.com/rooklift/nibbler).
-
 # Nibbler, deuza's fork
+
+> **This repository is no longer maintained.** The project lives on at [deuza/nibbler](https://github.com/deuza/nibbler). This repository remains online only for the pull requests opened on [rooklift/nibbler](https://github.com/rooklift/nibbler).
 
 **English** | [Français](README.fr.md)
 
