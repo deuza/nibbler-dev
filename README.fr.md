@@ -10,6 +10,8 @@
 
 # Nibbler, le fork de deuza
 
+> **Ce dépôt n'est plus maintenu.** Le projet continue dans [deuza/nibbler](https://github.com/deuza/nibbler). Ce dépôt reste en ligne uniquement pour les pull requests ouvertes sur [rooklift/nibbler](https://github.com/rooklift/nibbler).
+
 [English](README.md) | **Français**
 
 Nibbler est une interface d'analyse en temps réel pour moteurs d'échecs. Il fait tourner [Leela Chess Zero](https://github.com/LeelaChessZero/lc0) (Lc0) en arrière-plan et affiche en permanence ce que le moteur pense de la position en cours ; il fonctionne aussi avec des moteurs classiques comme [Stockfish](https://stockfishchess.org/). Vous pouvez charger et analyser des parties, faire examiner au moteur des coups précis, jouer contre lui, et le laisser jouer contre lui-même.
